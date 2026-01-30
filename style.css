@@ -333,7 +333,7 @@ a {
     right: -180px;
 }
 
-/* Card */
+/* Menu */
 
 .menu {
     width: 100%;
@@ -426,7 +426,6 @@ a {
     font-weight: 700;
     border-radius: 18px;
     font-size: 18px;
-    /* font-size: 30px; */
     position: absolute;
     left: 25px;
     bottom: 20px;
@@ -794,7 +793,7 @@ form p {
     border-radius: 25px;
     height: 500px;
     outline: none;
-    box-shadow: 0 0 8px 2px var(--rwrwrw-color);
+    box-shadow: 0 0 8px 2px var(--minus-color);
 }
 
 .our-address {
@@ -803,7 +802,7 @@ form p {
     padding: 15px;
     text-align: left;
     width: 100%;
-    box-shadow: 0 0 8px 2px var(--rwrwrw-color);
+    box-shadow: 0 0 8px 2px var(--minus-color);
 }
 
 .our-address-title {
